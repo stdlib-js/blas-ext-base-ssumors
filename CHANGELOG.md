@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
 -   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - **fix:** use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003) _(by Saurabh sharma, Athan Reines)_
 -   [`22fe7a6`](https://github.com/stdlib-js/stdlib/commit/22fe7a64a77d8fecc54da41dac870f2249b0c731) - **bench:** update benchmarks to use decimal literals [(#13849)](https://github.com/stdlib-js/stdlib/pull/13849) _(by Karan Anand)_
 -   [`abe2e55`](https://github.com/stdlib-js/stdlib/commit/abe2e550ce8c29d07dc21901e5ba4221f941a300) - **build:** add wasm configurations [(#13771)](https://github.com/stdlib-js/stdlib/pull/13771) _(by Karan Anand, Athan Reines)_
@@ -50,11 +51,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Partha Das
+-   Philipp Burckhardt
 -   Prajjwal Bajpai
 -   Saurabh sharma
 
