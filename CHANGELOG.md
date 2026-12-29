@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-29)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17885](https://github.com/stdlib-js/stdlib/issues/17885)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - **fix:** use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003) _(by Saurabh sharma, Athan Reines)_
 -   [`22fe7a6`](https://github.com/stdlib-js/stdlib/commit/22fe7a64a77d8fecc54da41dac870f2249b0c731) - **bench:** update benchmarks to use decimal literals [(#13849)](https://github.com/stdlib-js/stdlib/pull/13849) _(by Karan Anand)_
 -   [`abe2e55`](https://github.com/stdlib-js/stdlib/commit/abe2e550ce8c29d07dc21901e5ba4221f941a300) - **build:** add wasm configurations [(#13771)](https://github.com/stdlib-js/stdlib/pull/13771) _(by Karan Anand, Athan Reines)_
 -   [`8d13323`](https://github.com/stdlib-js/stdlib/commit/8d133232f414bf1c76d68d3b05152c103433c25e) - **bench:** refactor to use string interpolation in `blas/ext/base/ssumors` [(#10891)](https://github.com/stdlib-js/stdlib/pull/10891) _(by Partha Das)_
@@ -27,12 +50,13 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Partha Das
 -   Prajjwal Bajpai
+-   Saurabh sharma
 
 </section>
 
